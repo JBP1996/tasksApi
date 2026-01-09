@@ -3,12 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\models\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:models\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\enums\\statusenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:enums\\statusenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\tasksapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:tasksapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +34,85 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
-              "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "StatusEnum.cs",
+              "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Enums\\StatusEnum.cs",
+              "RelativeDocumentMoniker": "Enums\\StatusEnum.cs",
+              "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Enums\\StatusEnum.cs",
+              "RelativeToolTip": "Enums\\StatusEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T18:11:05.16Z",
+              "WhenOpened": "2026-01-09T22:11:43.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "tasksApi.http",
+              "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\tasksApi.http",
+              "RelativeDocumentMoniker": "tasksApi.http",
+              "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\tasksApi.http",
+              "RelativeToolTip": "tasksApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-01-09T21:48:04.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T21:50:41.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T21:50:36.151Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "WeatherForecast.cs",
-              "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\WeatherForecast.cs",
-              "RelativeDocumentMoniker": "WeatherForecast.cs",
-              "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\WeatherForecast.cs",
-              "RelativeToolTip": "WeatherForecast.cs",
+              "Title": "Tasks.cs",
+              "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Models\\Tasks.cs",
+              "RelativeDocumentMoniker": "Models\\Tasks.cs",
+              "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Models\\Tasks.cs",
+              "RelativeToolTip": "Models\\Tasks.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T18:10:54.911Z"
+              "WhenOpened": "2026-01-09T18:10:54.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Controllers\\TasksController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAASwBcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T18:11:05.16Z",
+              "EditorCaption": ""
             }
           ]
         }

@@ -1,6 +1,6 @@
 @tasksApi_HostAddress = http://localhost:5273
 
-GET {{tasksApi_HostAddress}}/weatherforecast/
+GET {{tasksApi_HostAddress}}/tasks/
 Accept: application/json
 
 ###
