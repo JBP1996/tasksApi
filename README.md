@@ -41,6 +41,7 @@ Tasks API
 - Alterar a lógica do Controller para apontar para o Business correspondente, assim que seja possivel buscar dados à bd
 - Implementar a restrição por Roles
 - Implementar lógica da autenticação e autorização utilizando oauth junto com jwt
+- Corrigir alguma coluna ou alguma situação de estrutura na Base de dados (caso necessário)
 
 ---
 
