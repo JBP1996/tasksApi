@@ -4,7 +4,7 @@ namespace tasksApi.Models
 {
     public class Tasks
     {
-        public Guid Id { get; set; }
+        public required string Id { get; set; }
         
         public string? Title { get; set; }
 

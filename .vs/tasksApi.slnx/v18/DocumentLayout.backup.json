@@ -3,32 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\repository\\.gitkeep||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:repository\\.gitkeep||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\models\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:models\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\tasksapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:tasksapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\enums\\statusenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:enums\\statusenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\tasksapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:tasksapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\models\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:models\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|c:\\users\\jbp work\\projects\\backend\\c#\\tasksapi\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A98DC37-72FE-29E9-9297-C5EA54E6E524}|tasksApi.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,56 +38,56 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": ".gitkeep",
-              "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Repository\\.gitkeep",
-              "RelativeDocumentMoniker": "Repository\\.gitkeep",
-              "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Repository\\.gitkeep",
-              "RelativeToolTip": "Repository\\.gitkeep",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-01-09T22:44:58.984Z",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T23:40:40.82Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "StatusEnum.cs",
               "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Enums\\StatusEnum.cs",
               "RelativeDocumentMoniker": "Enums\\StatusEnum.cs",
               "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Enums\\StatusEnum.cs",
               "RelativeToolTip": "Enums\\StatusEnum.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-09T22:11:43.176Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "tasksApi.http",
               "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\tasksApi.http",
               "RelativeDocumentMoniker": "tasksApi.http",
               "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\tasksApi.http",
               "RelativeToolTip": "tasksApi.http",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
               "WhenOpened": "2026-01-09T21:48:04.058Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
               "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-01-09T21:50:41.022Z",
               "EditorCaption": ""
@@ -100,33 +100,33 @@
               "RelativeDocumentMoniker": "Properties\\launchSettings.json",
               "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Properties\\launchSettings.json",
               "RelativeToolTip": "Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-01-09T21:50:36.151Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Tasks.cs",
               "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Models\\Tasks.cs",
               "RelativeDocumentMoniker": "Models\\Tasks.cs",
               "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Models\\Tasks.cs",
               "RelativeToolTip": "Models\\Tasks.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-09T18:10:54.911Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "TasksController.cs",
               "DocumentMoniker": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Controllers\\TasksController.cs",
               "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
               "ToolTip": "C:\\Users\\JBP work\\Projects\\backend\\c#\\tasksApi\\Controllers\\TasksController.cs",
               "RelativeToolTip": "Controllers\\TasksController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAASwB8AAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-09T18:11:05.16Z",
               "EditorCaption": ""

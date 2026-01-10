@@ -11,7 +11,7 @@ namespace tasksApi.Controllers
     {
         private static readonly Tasks[] _tasks = Enumerable.Range(1, 5).Select(index => new Tasks
         {
-            Id = Guid.NewGuid(),
+            Id = Guid.NewGuid().ToString(),
             Title = "Title " + index,
             Description = "Description " + index,
             Status = StatusEnum.Pending,
